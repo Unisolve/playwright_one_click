@@ -1,0 +1,41 @@
+# Playwright One-Click Bundle - Git Ignore File
+# This repository contains only source files and configuration.
+# Large portable binaries are downloaded during the build process.
+
+# ============================================
+# Portable runtime components (downloaded during build)
+# ============================================
+browsers/
+git/
+node/
+tests/
+
+# ============================================
+# NPM dependencies (installed via npm ci/install)
+# ============================================
+tests/node_modules/
+
+# ============================================
+# Test execution outputs
+# ============================================
+test-results/
+playwright-report/
+playwright/.cache/
+
+# ============================================
+# OS and Editor files
+# ============================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ============================================
+# Temporary files
+# ============================================
+*.log
+*.tmp
+HANDOVER.md
